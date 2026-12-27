@@ -1,0 +1,14 @@
+RONGXIN V5.3.6 FAVICON FIX
+
+Upload/overwrite these files together in the SAME web root (usually public_html):
+- index.html
+- favicon.ico
+- favicon-16.png
+- favicon-32.png
+- favicon-512.png
+- apple-touch-icon.png
+
+Do not upload icons into a separate folder. The HTML now uses relative ./ paths and a new v=5.3.6 cache key.
+After upload, test directly: https://www.rongxinbd.com/favicon.ico?v=5.3.6
+If that URL returns 404, the icon file is not in the domain's document root or the server is mapping the domain to another folder.
+Then hard-refresh the website and clear browser site data if the old favicon remains cached.
